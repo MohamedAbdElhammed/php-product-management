@@ -15,7 +15,6 @@ if (isset($_POST['register'])) {
     
     if ($checkEmail->num_rows > 0) {
         $_SESSION['register_error'] = 'Email is already registered!';
-        // $_SESSION['active_form'] = 'register';
     } else {
         $conn->query("INSERT INTO user (name, email, password, phone, gender) VALUES ('$name', '$email', '$password', '$phone', '$gender')");
     }
